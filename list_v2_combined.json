@@ -456,6 +456,54 @@
     },
     "154930123": {
      "title": "Подарите зазу))"
+    },
+    "104013430": {
+     "durationMs": 145554
+    },
+    "68016272": {
+     "durationMs": 170031
+    },
+    "42498658": {
+     "durationMs": 243435
+    },
+    "80479352": {
+     "durationMs": 155637
+    },
+    "50534120": {
+     "durationMs": 266057
+    },
+    "23090240": {
+     "durationMs": 236307
+    },
+    "48123773": {
+     "durationMs": 218371
+    },
+    "48127369": {
+     "durationMs": 135523
+    },
+    "48592065": {
+     "durationMs": 245086
+    },
+    "52033774": {
+     "durationMs": 200045
+    },
+    "53586392": {
+     "durationMs": 288653
+    },
+    "73092507": {
+     "durationMs": 209583
+    },
+    "81747392": {
+     "durationMs": 280981
+    },
+    "84423662": {
+     "durationMs": 130142
+    },
+    "99172317": {
+     "durationMs": 104489
+    },
+    "109050938": {
+     "durationMs": 175595
     }
    },
    "albums": {
@@ -1077,6 +1125,74 @@
       {
        "id": 147713024,
        "durationMs": 66900
+      },
+      {
+       "durationMs": 145554,
+       "id": 104013430
+      },
+      {
+       "durationMs": 170031,
+       "id": 68016272
+      },
+      {
+       "durationMs": 243435,
+       "id": 42498658
+      },
+      {
+       "durationMs": 155637,
+       "id": 80479352
+      },
+      {
+       "durationMs": 266057,
+       "id": 50534120
+      },
+      {
+       "durationMs": 236307,
+       "id": 23090240
+      },
+      {
+       "durationMs": 218371,
+       "id": 48123773
+      },
+      {
+       "durationMs": 135523,
+       "id": 48127369
+      },
+      {
+       "durationMs": 245086,
+       "id": 48592065
+      },
+      {
+       "durationMs": 476020,
+       "id": 48592477
+      },
+      {
+       "durationMs": 200045,
+       "id": 52033774
+      },
+      {
+       "durationMs": 288653,
+       "id": 53586392
+      },
+      {
+       "durationMs": 209583,
+       "id": 73092507
+      },
+      {
+       "durationMs": 280981,
+       "id": 81747392
+      },
+      {
+       "durationMs": 130142,
+       "id": 84423662
+      },
+      {
+       "durationMs": 104489,
+       "id": 99172317
+      },
+      {
+       "durationMs": 175595,
+       "id": 109050938
       }
      ],
      "urlTemplate": "raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/%%"
